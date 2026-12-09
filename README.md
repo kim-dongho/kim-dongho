@@ -1,4 +1,4 @@
-프론트엔드 개발자입니다. TypeScript와 React로 웹을 개발하고, 접근성 검사와 개발 자동화 도구를 만듭니다.
+프론트엔드 개발자입니다. Claude Code와 Codex를 실제 프로젝트에 적용하고, Hook과 Skill로 에이전트의 작업 흐름을 설계합니다.
 
 [기술 블로그](https://blog.kim-dongho.dev/) · [WakaTime](https://wakatime.com/@dd603e29-c62d-4a93-8b27-4a7167c13f1a)
 
