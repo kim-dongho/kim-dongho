@@ -2,11 +2,9 @@ Claude Code와 Codex가 코드 검사와 접근성 테스트를 빠뜨리지 않
 
 [기술 블로그](https://blog.kim-dongho.dev/) · [WakaTime](https://wakatime.com/@dd603e29-c62d-4a93-8b27-4a7167c13f1a)
 
-## 주로 쓰는 도구
+## 기술 스택
 
-- **코딩 에이전트** · Claude Code, Codex, Gemini CLI, MCP
-- **웹과 접근성** · TypeScript, React, Next.js, Astro, axe-core, Playwright
-- **퀀트 플랫폼** · Python, FastAPI, TimescaleDB, Docker Compose
+TypeScript · React · Next.js · Astro · axe-core · Playwright · Python · FastAPI · TimescaleDB · Docker Compose
 
 ## 프로젝트
 
