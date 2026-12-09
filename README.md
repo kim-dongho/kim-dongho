@@ -1,4 +1,4 @@
-Claude Code와 Codex가 코드 검사와 접근성 테스트를 빠뜨리지 않도록 Hook, Skill, MCP 도구를 만듭니다.
+AI 코딩 에이전트를 프로젝트에 써 보고, 필요한 도구는 직접 만듭니다.
 
 [기술 블로그](https://blog.kim-dongho.dev/) · [WakaTime](https://wakatime.com/@dd603e29-c62d-4a93-8b27-4a7167c13f1a)
 
