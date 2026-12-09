@@ -1,11 +1,12 @@
-프론트엔드 개발자입니다. Claude Code와 Codex를 실제 프로젝트에 적용하고, Hook과 Skill로 에이전트의 작업 흐름을 설계합니다.
+Claude Code와 Codex가 코드 검사와 접근성 테스트를 빠뜨리지 않도록 Hook, Skill, MCP 도구를 만듭니다.
 
 [기술 블로그](https://blog.kim-dongho.dev/) · [WakaTime](https://wakatime.com/@dd603e29-c62d-4a93-8b27-4a7167c13f1a)
 
-## 기술 스택
+## 주로 쓰는 도구
 
-- **프론트엔드** · TypeScript, JavaScript, React, Next.js, React Query, Recoil
-- **마크업과 스타일** · HTML5, SCSS, Emotion, styled-components
+- **코딩 에이전트** · Claude Code, Codex, Gemini CLI, MCP
+- **웹과 접근성** · TypeScript, React, Next.js, Astro, axe-core, Playwright
+- **퀀트 플랫폼** · Python, FastAPI, TimescaleDB, Docker Compose
 
 ## 프로젝트
 
